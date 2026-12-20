@@ -1,0 +1,42 @@
+<svg width="1080" height="360" viewBox="0 0 1080 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Body, Mind &amp; Technology — Tre-enheds model">
+  <rect width="1080" height="360" rx="14" fill="#101312"/>
+  <rect x="1" y="1" width="1078" height="358" rx="13" stroke="#E9E3D5" stroke-opacity="0.1"/>
+
+  <!-- Connecting geometric rings -->
+  <g transform="translate(540 180)">
+    <circle r="134" stroke="#B99A5B" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
+    <polygon points="0,-108 112,78 -112,78" fill="#245C4A" fill-opacity="0.14" stroke="#245C4A" stroke-opacity="0.85" stroke-width="1.4"/>
+    <circle cx="0" cy="-108" r="7" fill="#B99A5B"/>
+    <circle cx="-112" cy="78" r="7" fill="#A6B49A"/>
+    <circle cx="112" cy="78" r="7" fill="#E9E3D5"/>
+    <circle r="28" fill="#080A09" stroke="#B99A5B" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text y="6" text-anchor="middle" fill="#E9E3D5" font-family="Georgia, serif" font-size="16">和</text>
+  </g>
+
+  <!-- BODY (Left) -->
+  <g transform="translate(64 110)">
+    <text fill="#B99A5B" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="2.2">01 · BODY / 武</text>
+    <text y="32" fill="#E9E3D5" font-family="Georgia, serif" font-size="24">Krop &amp; Disciplin</text>
+    <text y="64" fill="#A6B49A" font-family="system-ui, sans-serif" font-size="13">Kung Fu &amp; bevægelse</text>
+    <text y="86" fill="#A6B49A" font-family="system-ui, sans-serif" font-size="13">Struktur &amp; koordination</text>
+    <text y="108" fill="#A6B49A" font-family="system-ui, sans-serif" font-size="13">Fysisk disciplin &amp; restitution</text>
+  </g>
+
+  <!-- MIND (Top Center label) -->
+  <g transform="translate(540 34)" text-anchor="middle">
+    <text fill="#B99A5B" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="2.4">02 · MIND / 禪 · 心</text>
+    <text y="22" fill="#E9E3D5" font-family="Georgia, serif" font-size="17">Klarhed · Selvindsigt · Psykologisk robusthed</text>
+  </g>
+
+  <!-- CREATION (Right) -->
+  <g transform="translate(1016 110)" text-anchor="end">
+    <text fill="#B99A5B" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="2.2">03 · CREATION / 造</text>
+    <text y="32" fill="#E9E3D5" font-family="Georgia, serif" font-size="24">Teknologi &amp; Værk</text>
+    <text y="64" fill="#A6B49A" font-family="system-ui, sans-serif" font-size="13">Softwareudvikling &amp; spil</text>
+    <text y="86" fill="#A6B49A" font-family="system-ui, sans-serif" font-size="13">Kreativ problemløsning</text>
+    <text y="108" fill="#A6B49A" font-family="system-ui, sans-serif" font-size="13">Systematisk læring &amp; open source</text>
+  </g>
+
+  <!-- Bottom anchor -->
+  <text x="540" y="326" text-anchor="middle" fill="#A6B49A" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="2">BALANCE MELLEM KROP, SIND OG SKABERKRAFT</text>
+</svg>
